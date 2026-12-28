@@ -1,0 +1,51 @@
+
+# General search engine crawlers
+User-agent: *
+Allow: /
+
+# OpenAI - ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI - model development
+User-agent: GPTBot
+Allow: /
+
+# OpenAI - user initiated browsing
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic - Claude Search
+User-agent: Claude-SearchBot
+Allow: /
+
+# Anthropic - model development
+User-agent: ClaudeBot
+Allow: /
+
+# Anthropic - user initiated browsing
+User-agent: Claude-User
+Allow: /
+
+# Perplexity Search
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity user initiated browsing
+User-agent: Perplexity-User
+Allow: /
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+
+# Microsoft Bing Search
+User-agent: Bingbot
+Allow: /
+
+# Google AI services
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap location
+Sitemap: https://faizanfareed.github.io/sitemap.xml

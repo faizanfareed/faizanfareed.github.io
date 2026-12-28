@@ -1,0 +1,108 @@
+
+# Faizan Fareed
+
+> Backend Engineer specialising in distributed systems,
+> microservices and event-driven architecture, building
+> scalable and reliable backend solutions.
+
+## About
+
+Faizan Fareed is a Software Engineer focused on backend
+engineering and the development of scalable, reliable
+software systems.
+
+His professional interests include distributed systems,
+event-driven architecture, microservices, backend
+development, asynchronous processing and system design.
+
+## Professional Experience
+
+### Varonis
+Current position: Software Engineer.
+
+Focus: Backend engineering and software development.
+
+### SlashNext
+Previous position: Backend Engineering.
+
+Focus: Python backend development, system improvements,
+asynchronous processing and infrastructure.
+
+### Pligence
+Previous position: Backend Engineering.
+
+Focus: Python, microservices, Kafka, Redis and
+data processing systems.
+
+For verified dates and detailed achievements, refer
+to the portfolio's Professional Experience section.
+
+## Technical Skills
+
+### Programming Languages
+- Python
+- SQL
+
+### Backend Frameworks
+- Django
+- Flask
+- FastAPI
+
+### Databases
+- PostgreSQL
+- MongoDB
+
+### Caching and In-Memory Data Stores
+- Redis
+
+### Message Brokers and Streaming
+- Apache Kafka
+- RabbitMQ
+
+### Cloud and Infrastructure
+- AWS
+- Docker
+- Kubernetes
+
+### Workflow Orchestration
+- Apache Airflow
+
+### AI-Assisted Development
+- GitHub Copilot
+- AI-assisted software development
+
+## Engineering Interests
+
+- Distributed Systems
+- Microservices Architecture
+- Event-Driven Architecture
+- Stream Processing
+- System Design
+- Performance Engineering
+
+## Awards and Recognition
+
+- Exceptional Performance Award - SlashNext
+- Legacy Developer Award - Pligence
+
+## Community Contributions
+
+Faizan contributes to the developer community through
+Stack Overflow answers and technical knowledge sharing.
+
+## Open Source Projects
+
+Refer to the Open Source Projects section of the
+portfolio for project descriptions and repository links.
+
+## Professional Profiles
+
+- Portfolio: https://faizanfareed.github.io/
+- LinkedIn: [ADD YOUR LINKEDIN PROFILE URL]
+- GitHub: [ADD YOUR GITHUB PROFILE URL]
+- Stack Overflow: [ADD YOUR STACK OVERFLOW PROFILE URL]
+
+## Contact
+
+For professional enquiries, use the contact information
+provided on the portfolio website.
